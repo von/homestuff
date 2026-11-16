@@ -8,7 +8,7 @@ _fzf_git_commit_widget() {
   test $? -ne 0 && return
 
   local selected=$( \
-    git log --pretty=oneline --abbrev-commit --color=always --decorate=full  | \
+    git log --all --pretty=oneline --abbrev-commit --color=always --decorate=full  | \
     fzf --no-sort --ansi \
       --bind=right:preview-page-down,left:preview-page-up \
       --preview="git show --color=always \$(echo {} | cut -d ' ' -f 1)" \
