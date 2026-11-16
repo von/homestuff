@@ -2,6 +2,7 @@
   "debug.modules": {
     "appkeys" : false,
     "MirrorDisplay" : true,
-    "WebNotes" : true
+    "WebNotes" : true,
+    "WatcherWatcher" : true
   }
 }
