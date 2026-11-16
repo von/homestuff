@@ -36,6 +36,10 @@ bind generic <Ctrl-R> :source ~/.tigrc
 ######
 # Status view
 
+# B prompts for and checks out a branch
+# '+' echos first line of output to status but doesn't block
+bind status B +git checkout "%(prompt Enter branch name: )"
+
 # R runs 'git rb' to rebase back to origin/master (my alias)
 bind status R !git rb
 
