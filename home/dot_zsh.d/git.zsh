@@ -9,6 +9,11 @@ alias gp='git stash save "Temporary stash for pull" && git pull && git stash pop
 alias gs='git status --porcelain'
 alias ts='tig status'  # Start tig in status mode
 
+# I use a "wip" branch to commit things I'm not ready to push
+# These aliases allow me to switch between 'main' and 'wip' easily
+alias main='git switch main'
+alias wip='git switch wip'
+
 # CD to root of git repo
 git-root() {
  cd $(git rev-parse --show-toplevel)
