@@ -68,7 +68,7 @@ if test $(uname) = "Darwin" ; then
   # List all USB devices
   # Kudos: https://apple.stackexchange.com/a/170118/104604
   usb-list() {
-    ioreg -p IOUSB -w0
+    ioreg -p IOUSB -w0 | sed 's/[^o]*o //; s/@.*$//' | grep -v '^Root.*'
   }
 
   # Kudos on Mac DNS CLI:
