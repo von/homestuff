@@ -67,8 +67,14 @@ function TimeMachineEjector:runningStateFunction(tmutilOuput)
     local success, errorMsg = hs.fs.volume.eject(self.mountPoint)
     if success then
       self.log.df("Successfully ejected %s", self.mountPoint)
+      hs.notify.show("Time Machine Backup Completed",
+          "Volume Ejected",
+          self.mountPoint)
     else
       self.log.ef("Failed to eject %s: %s", self.mountPoint, errorMsg)
+      hs.notify.show("Time Machine Backup Completed",
+          "Failed to eject volume",
+          self.mountPoint)
     end
   end
 end
