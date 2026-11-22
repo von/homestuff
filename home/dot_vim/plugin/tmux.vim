@@ -50,6 +50,23 @@ function! TmuxFloatingGit(gitcmd="")
   :call TmuxOpenFloatingPane("-x 50\\% -y 75\\% git " .. a:gitcmd)
 endfunction
 
+
+" TmuxFloatingTig
+"
+" Run given tig command in a floating tmux pane
+" Requres tmux >=3.8
+"
+" Arguments:
+"   * A string containing the arguments to tig.
+"
+" Returns:
+"   * Nothing
+
+function! TmuxFloatingTig(tigcmd="")
+  :call TmuxOpenFloatingPane("-x 50\\% -y 75\\% tig " .. a:tigcmd)
+endfunction
+
+
 " TmuxPopupGitroot
 "
 " Create a tmux popup running a session in the gitroot of the current
