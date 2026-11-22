@@ -35,6 +35,21 @@ function! TmuxOpenFloatingPane(shcmd="")
 endfunction
 
 
+" TmuxFloatingGit
+"
+" Run given git command in a floating tmux pane
+" Requres tmux >=3.8
+"
+" Arguments:
+"   * A string containing the arguments to git.
+"
+" Returns:
+"   * Nothing
+
+function! TmuxFloatingGit(gitcmd="")
+  :call TmuxOpenFloatingPane("-x 50\\% -y 75\\% git " .. a:gitcmd)
+endfunction
+
 " TmuxPopupGitroot
 "
 " Create a tmux popup running a session in the gitroot of the current
