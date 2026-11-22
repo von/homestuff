@@ -5,13 +5,22 @@ set -o errexit  # Exit on error
 
 current_branch=$(git rev-parse --abbrev-ref HEAD)
 
-# Kudos: https://stackoverflow.com/a/9753364/197789
-remote_branch=$(git rev-parse --abbrev-ref --symbolic-full-name @{u})
+if test "${current_branch}" != "wip" ; then
+  # By default, rebase to remote branch
+  # Kudos: https://stackoverflow.com/a/9753364/197789
+  rebase_to=$(git rev-parse --abbrev-ref --symbolic-full-name @{u})
+else
+  # Special case for wip branch: rebase to main branch
+
+  # Determine name of main branch
+  # Kudos: https://superuser.com/a/1834800/128341
+  rebase_to=$(git remote show origin | sed -n '/HEAD branch/s/.*: //p')
+fi
 
 # Get common ancestor of current and remote branchs
 # Kudos: https://stackoverflow.com/a/1549155/197789
-ancestor=$(git merge-base HEAD ${remote_branch})
+ancestor=$(git merge-base HEAD ${rebase_to})
 
-echo "Rebasing to $remote_branch (${ancestor})"
+echo "Rebasing to $rebase_to (${ancestor})"
 git rebase -i ${ancestor}
 exit $?
