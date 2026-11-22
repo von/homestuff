@@ -33,9 +33,12 @@ if test -n "${TMUX}" ; then
         tmux new-pane -A ${cmd}
     }
 
-    # Space at end of alias causes next argument to be expanded
-    # Kudos: http://www.acm.uiuc.edu/workshops/zsh/related/messy_global.html
-    alias t='tmux-popup '
+    t() {
+      tmux-popup "${@}"
+    }
+    # Complete arguments to 't' as we would any command
+    # t() Must be function (not an alias) for completion to work
+    compdef _precommand t
 
     # tmux new window with optional command
     tmux-new-window() {
@@ -43,8 +46,11 @@ if test -n "${TMUX}" ; then
         tmux new-window ${cmd}
     }
 
-    # See above regarding trailing space
-    alias T='tmux-new-window '
+    # See above regarding completion
+    T() {
+      tmux-new-window "${@}"
+    }
+    compdef _precommand T
 
     # Display stdin in PAGER in tmux split window
     tl() {
