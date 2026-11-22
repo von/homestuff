@@ -23,13 +23,15 @@ let &t_8b="\<Esc>[48;2;%lu;%lu;%lum"
 " Requres tmux >=3.8
 "
 " Arguments:
-"   * None
+"   * Optional: a string that is appended to the tmux command. Intended
+"     to contain a shell command to be run in the tmux pane.
 "
 " Returns:
 "   * Nothing
 
-function! TmuxOpenFloatingPane()
-  silent !tmux new-pane -A
+function! TmuxOpenFloatingPane(shcmd="")
+  let l:cmd = "silent !tmux new-pane -A " .. a:shcmd
+  execute l:cmd
 endfunction
 
 
