@@ -440,6 +440,18 @@ augroup lasttab
 augroup END
 nnoremap <silent> TT :exe "tabn " . g:lasttab<cr>
 
+" T<number> jumps to given tab
+" Note that '<leader>#' does the same thing.
+nnoremap <silent> T1 :tabn 1<cr>
+nnoremap <silent> T2 :tabn 2<cr>
+nnoremap <silent> T3 :tabn 3<cr>
+nnoremap <silent> T4 :tabn 4<cr>
+nnoremap <silent> T5 :tabn 5<cr>
+nnoremap <silent> T6 :tabn 6<cr>
+nnoremap <silent> T7 :tabn 7<cr>
+nnoremap <silent> T8 :tabn 8<cr>
+nnoremap <silent> T9 :tabn 9<cr>
+
 " }}} T prefix for tab command "
 
 " Use Tab/S-Tab to jump forward/backward in search hits {{{ "
