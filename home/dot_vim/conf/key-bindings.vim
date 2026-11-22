@@ -55,9 +55,9 @@ let mapleader = "\<Space>"
 " Following are a mix of Fugitive, GitGutter, and Fzf
 " Use ':tab <cmd>' to open some commands in new tab
 " kudos: https://github.com/tpope/vim-fugitive/issues/727
-nnoremap <leader>ga :tab Git commit --amend<cr>
+nnoremap <leader>ga :call TmuxFloatingGit("commit --amend")<cr>
 nnoremap <leader>gb :Git blame<cr>
-nnoremap <leader>gc :tab Git commit<cr>
+nnoremap <leader>gc :call TmuxFloatingGit("commit")<cr>
 nnoremap <leader>gd :GitGutterPreviewHunk<cr>
 nnoremap <leader>gD :Git difftool<cr>
 nnoremap <leader>gf :GitGutterFold<cr>
@@ -65,7 +65,7 @@ nnoremap <leader>gl :BCommits<cr>
 nnoremap <leader>gp :Git pull<cr>
 nnoremap <leader>gP :Git push<cr>
 nnoremap <leader>gs :call GitAddHunkOrFile()<cr>
-nnoremap <leader>gS :tab Git<cr>
+nnoremap <leader>gS :call TmuxFloatingTig("status")<cr>
 nnoremap <leader>gz :GitGutterFold<cr>
 nnoremap <leader>g! :GitGutterUndoHunk<cr>
 
