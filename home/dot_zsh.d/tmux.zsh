@@ -26,9 +26,16 @@ if test -n "${TMUX}" ; then
         tmux split-window -v ${cmd}
     }
 
+    # tmux popup and run optional command
+    tmux-popup() {
+        local cmd="${(j. .)${(q)@}}"
+        echo $cmd  # DEBUG
+        tmux new-pane -A ${cmd}
+    }
+
     # Space at end of alias causes next argument to be expanded
     # Kudos: http://www.acm.uiuc.edu/workshops/zsh/related/messy_global.html
-    alias t='tmux-split '
+    alias t='tmux-popup '
 
     # tmux new window with optional command
     tmux-new-window() {
