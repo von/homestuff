@@ -22,11 +22,6 @@ function QRCode:debug(enable)
   end
 end
 
--- Return a unique, temporary filename
--- Caller is responsible for removing file when done
-local function tmpfile(suffix)
-end
-
 -- Given a string, encode it and write it out to png file given by path
 -- Returns true on success, false otherwise
 function QRCode:encode(str, path)
