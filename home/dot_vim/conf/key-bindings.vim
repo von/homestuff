@@ -434,6 +434,9 @@ nnoremap <silent> Tl :Unite tab<cr>
 " New tab
 nnoremap <silent> Tn :tabnew<cr>
 
+" Rename tab
+nnoremap Tr :TabooRename<space>
+
 " Last tab
 " Kudos: https://superuser.com/a/675119/128341
 let g:lasttab = tabpagenr()
