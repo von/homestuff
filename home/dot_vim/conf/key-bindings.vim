@@ -422,8 +422,11 @@ nnoremap <silent> N   Nzv:call HLNext(0.4)<cr>
 " T prefix for tab command {{{ "
 " Kudos: http://vim.wikia.com/wiki/Alternative_tab_navigation
 
+" Create tab
+nnoremap <silent> Tc :tabnew<cr>
+
 " Close tab
-nnoremap <silent> Tc :tabclose<cr>
+nnoremap <silent> TC :tabclose<cr>
 
 " List of tabs
 nnoremap <silent> Tl :Unite tab<cr>
