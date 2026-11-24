@@ -16,6 +16,7 @@ typeset -Ag BOOKMARKS=(
   [pasteboardext]="~/.hammerspoon/myspoons/pasteboardext.spoon"
   [pasteregister]="~/.hammerspoon/myspoons/pasteregister.spoon"
   [pastestack]="~/.hammerspoon/myspoons/pastestack.spoon"
+  [pastetransform]="~/.hammerspoon/myspoons/pastetransform.spoon"
   [screensaver]="~/.hammerspoon/myspoons/screensaver.spoon"
   [tiler]="~/.hammerspoon/myspoons/tiler.spoon"
   [ww]="~/.hammerspoon/myspoons/watcherwatcher.spoon"
