@@ -357,12 +357,6 @@ bind n command-prompt -p "Window name:" "rename-window '%1'"
 bind N command-prompt -p "Session name:" "rename-session '%1'"
 
 ######
-# Jump to last prompt (p)
-# Note the search requires the escape sequence in my prompt as described
-# in the tmux man page.
-bind-key p copy-mode\; send-keys -X previous-prompt
-
-######
 # Split window and open iPython (P)
 bind P split-window -v 'ipython'
 
