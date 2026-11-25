@@ -10,6 +10,10 @@
 command! -nargs=1 -complete=help H :enew | :set buftype=help | :h <args>
 " }}} "H" command for current window help "
 
+" Map ':Wq' (which I tend to type accidentally) to ':wq'
+" Kudos: https://stackoverflow.com/a/12827001/197789
+command! Wq wq
+
 " Command abbreviations (cabber and CommandCabbr wrapper) are more flexible,
 " http://vimdoc.sourceforge.net/htmldoc/map.html#Abbreviations
 " http://vim.wikia.com/wiki/Replace_a_builtin_command_using_cabbrev
