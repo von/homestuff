@@ -118,7 +118,10 @@ Plug 'Shougo/vimproc.vim', {'do' : 'make'}
 " For grep via <leader>g
 Plug 'Shougo/unite.vim'
 
-" Let me associate buffers with tabs
+" Associate buffers with tabs
+" For each buffer as I visit it, sets t:tabpagebuffer array with buffer
+" numbers as index to associate buffers with arrays. Used by united.vim
+" and other plugins
 Plug 'Shougo/tabpagebuffer.vim'
 
 " Allow snippet expansion with <tab>
