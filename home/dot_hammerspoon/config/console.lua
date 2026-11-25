@@ -212,3 +212,9 @@ debugWindowCallbacks = function(duration)
   hs.timer.doAfter(duration, function() filter:unsubscribeAll() hs.printf("Debugging done") end)
   hs.printf("Debugging window creation events for %d seconds", duration)
 end
+
+dumpPasteboardTypes = function()
+  local types = hs.pasteboard.pasteboardTypes()
+  hs.printf("%s", types)
+end
+
