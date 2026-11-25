@@ -258,6 +258,8 @@ function zshrc()
 # Move cursor to bottom of screen
 # Kudos: https://superuser.com/a/1546467/128341
 # Force zsh to update window size
+# XXX This isn't working correctly in the first windows in a tmux session.
+#     The first cursor ends up in about the middle of the window.
 kill -WINCH $$
 tput cup "$LINES"
 
