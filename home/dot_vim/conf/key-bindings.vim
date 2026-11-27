@@ -434,6 +434,9 @@ nnoremap <silent> Tl :Unite tab<cr>
 " New tab
 nnoremap <silent> Tn :tabnew<cr>
 
+" Close tab
+nnoremap <silent> Tq :tabclose<cr>
+
 " Rename tab
 nnoremap Tr :TabooRename<space>
 
