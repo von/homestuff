@@ -24,6 +24,7 @@ module.debug = function(enable)
 end
 
 -- TODO: Add guard to avoid mounting something twice
+-- TODO: A failed mount doesn't seem to be detected
 module.new = function(volname)
   return function()
     local taskFunction = function(callback)
