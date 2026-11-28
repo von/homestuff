@@ -1,0 +1,8 @@
+session_name: develop
+start_directory: ~/develop/
+windows:
+  - window_name: shells
+    layout: even-horizontal
+    panes:
+      -
+      -
