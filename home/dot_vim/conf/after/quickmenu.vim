@@ -1,4 +1,5 @@
 " Configuration for quickmenu
+" https://github.com/skywind3000/quickmenu.vim
 
 " Guard
 try
@@ -13,6 +14,9 @@ call quickmenu#reset()
 
 " enable cursorline (L) and cmdline help (H)
 let g:quickmenu_options = "HL"
+
+" Usage:
+" call quickmenu#append("Menu text", "action", "Help")
 
 " Git
 call quickmenu#append("# Git", '')
