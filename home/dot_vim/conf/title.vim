@@ -13,7 +13,7 @@ set title
 " The concatenation of the colon is a hack to prevent vim from
 " interpreting the string as a modeline. Need to use let to do
 " string catenation.
-let &titlestring="vim" . ":%F%(\ %M%)"
+let &titlestring="vim:%F%(\ %M%)"
 
 " Use 99% of available width for title
 let &titlelen=99
