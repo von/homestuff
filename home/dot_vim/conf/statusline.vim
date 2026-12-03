@@ -1,4 +1,5 @@
 " statusline configuration (via airline)
+" https://github.com/vim-airline/vim-airline
 " Source this and then use AirlineRefresh to reload
 
 " Always display the status line, even if only one window is displayed
@@ -19,8 +20,9 @@ let g:airline#extensions#unite#enabled = 0
 " Show whitespace errors
 let g:airline#extensions#whitespace#enabled = 1
 
-" Set airline theme
+" Set airline theme (colors)
 " Kudos: http://choorucode.com/2015/03/18/how-to-use-themes-in-airline/
+" see ../autoload/airline/themes/vonairlinetheme.vim
 let g:airline_theme='vonairlinetheme'
 
 
