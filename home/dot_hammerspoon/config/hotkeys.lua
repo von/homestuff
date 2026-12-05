@@ -669,7 +669,7 @@ appkeys.register("Google Chrome",
     hs.hotkey.new(modifiers.ctrl, "Left", chrome.wrapped.previousTab()),
     hs.hotkey.new(modifiers.ctrl, "Up", chrome.wrapped.previousTab()),
     hs.hotkey.new(modifiers.ctrl, "Right", chrome.wrapped.nextTab()),
-    -- I had to remap System Settings / Keyboard / Keyboard Shortcuts / 
+    -- I had to remap System Settings / Keyboard / Keyboard Shortcuts /
     -- Mission Control / Applicaiton Windows to allow the following to work.
     hs.hotkey.new(modifiers.ctrl, "Down", chrome.wrapped.nextTab())
   })
