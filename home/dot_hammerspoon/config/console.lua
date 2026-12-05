@@ -215,6 +215,8 @@ end
 
 dumpPasteboardTypes = function()
   local types = hs.pasteboard.pasteboardTypes()
-  hs.printf("%s", types)
+  for _, type in ipairs(types) do
+    hs.printf("%s", type)
+  end
 end
 
