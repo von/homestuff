@@ -1,6 +1,6 @@
 " Map left and right to open and close folds
 " These bindings let me easly open and close fold with left and right.
-" The behavior is close to what vim foes with 'foldopen'/'fdo' but
+" The behavior is close to what vim does with 'foldopen'/'fdo' but
 " adds moving to column 1 on fold opening and working at last column
 " in the line (i.e. the cursor doesn't have to move to work).
 
