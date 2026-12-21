@@ -499,6 +499,7 @@ endif
 " }}} Shift-arrows for when not in tmux "
 
 " Timeouts {{{ "
+" Note that these are globals and cannot be set local in any way.
 
 " Timeout on mappings and key codes
 set timeout ttimeout
