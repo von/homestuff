@@ -12,6 +12,27 @@
 set refresh-mode = after-command
 
 #######
+# Main view options
+
+# Simplifieid date view in main (w/o TZ)
+set main-view-date = custom
+set main-view-date-format = "%Y-%m-%d %H:%M"
+
+# Shortened author name
+set main-view-author = abbreviated
+
+# More readable colors
+color main.date color50 black
+color main.author color46 black
+
+#######
+# Log view options
+
+color log.author color46 black
+# Color of filenames
+color log.diff-stat cyan black
+
+#######
 #  Key Bindings
 
 ######
