@@ -89,7 +89,7 @@ hi uniteSource__GrepPattern cterm=underline ctermfg=yellow guifg=Yellow
 " HTML {{{ "
 hi clear htmlItalic
 hi htmlItalic     cterm=italic ctermfg=grey guifg=Gray
-" }}} Unite "
+" }}} HTML "
 " vim {{{
 hi vimHiCtermError cterm=underline ctermfg=red guifg=Red
 hi vimUserAttrbError cterm=underline ctermfg=red guifg=Red
