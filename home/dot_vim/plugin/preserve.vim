@@ -1,5 +1,5 @@
 " Preserve(): save last search, and cursor position.
-" Not command must be an ex command (e.g., ":norm gg=G")
+" Note command must be an ex command (e.g., ":norm gg=G")
 " Kudos: https://github.com/nelstrom/dotfiles/blob/master/vimrc
 function! Preserve(command)
   let _s=@/
