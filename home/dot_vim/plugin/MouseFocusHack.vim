@@ -1,6 +1,6 @@
 " MouseFocusHack.vim
 "
-" When regains focus with a mouse click, don't move the cursor
+" When regaining focus due to a mouse click, don't move the cursor
 " based on that click.
 " Kudos: https://vi.stackexchange.com/a/15982/2881
 
