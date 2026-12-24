@@ -10,13 +10,6 @@
 " Note that vim-tmux-navigator uses the following keybindings:
 " C-h, C-l, C-j, C-k, C-\
 
-" Disable automatic keybinds of bundles {{{ "
-
-" Buffergator
-let g:buffergator_suppress_keymaps=1
-
-" }}} Disable automatic keybinds of bundles "
-
 " Multi-character bindings:
 "  <leader> (space)   Used for navigation and UI manipulation
 "  <comma>            Used to change buffer contents
