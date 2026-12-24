@@ -41,9 +41,6 @@ Plug 'vim-airline/vim-airline-themes'
 " Rename current buffer with ':rename <name>'
 Plug 'danro/rename.vim'
 
-" C-p: Open files with fuzzy matching
-Plug 'ctrlpvim/ctrlp.vim'
-
 if !has("gui_running")
   " Allow one-keystroke navigation between vi panes and tmux panes
   " Use Control-<arrow keys> to switch between panes/vim windows
